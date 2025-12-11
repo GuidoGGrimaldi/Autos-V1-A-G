@@ -17,7 +17,8 @@
       </div>
     </template>
     <template #right>
-      <AppNavbarActions class="app-navbar__actions" :is-mobile="isMobile" />
+      <!-- <AppNavbarActions class="app-navbar__actions" :is-mobile="isMobile" /> -->
+      <VaButton preset="small" color="danger" icon="logout" class="mr-4" @click="onLogout"> Cerrar sesión</VaButton>
     </template>
   </VaNavbar>
 </template>

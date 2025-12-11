@@ -22,6 +22,35 @@ const routes: Array<RouteRecordRaw> = [
         component: () => import('../pages/admin/dashboard/Dashboard.vue'),
       },
       {
+        path: '/vin/:vin',
+        name: 'VinDetalle',
+        component: () => import('@/pages/VinDetallePage.vue'),
+        props: true,
+      },
+      {
+        path: '/autos',
+        name: 'autos',
+        component: () => import('@/pages/AutosPage.vue'),
+      },
+      {
+        path: 'danos',
+        name: 'danos.list',
+        component: () => import('../pages/DanosPage.vue'),
+        meta: { title: 'Daños' },
+      },
+
+      {
+        name: 'embarques',
+        path: 'embarques',
+        component: () => import('../pages/EmbarquesPage.vue'),
+      },
+      {
+        name: 'embarque-detalle',
+        path: 'embarques/:id',
+        component: () => import('../pages/EmbarqueDetallePage.vue'),
+        props: true,
+      },
+      {
         name: 'settings',
         path: 'settings',
         component: () => import('../pages/settings/Settings.vue'),

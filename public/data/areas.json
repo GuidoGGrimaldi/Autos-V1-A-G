@@ -1,0 +1,67 @@
+{
+  "areasMacro": [
+    { "id": "PARACHOQUE_DEL",  "code": 2,  "label": "PARACHOQUE DELANTERO",   "position": "0 0.45 2.30" },
+
+    { "id": "RETROVISOR_IZQ",  "code": 35, "label": "RETROVISOR IZQUIERDO",   "position": "1 1.05 0.75" },
+    { "id": "RETROVISOR_DER",  "code": 36, "label": "RETROVISOR DERECHO",     "position": "-1 1.05 0.75" },
+
+    { "id": "GUARDAFANGO_FL",  "code": 4,  "label": "GUARDAFANGO DELANTERO IZQUIERDO",   "position": "0.95 0.80 1.55" },
+    { "id": "GUARDAFANGO_FR",  "code": 6,  "label": "GUARDAFANGO DELANTERO DERECHO",    "position": "-0.95 0.80 1.55" },
+    { "id": "GUARDAFANGO_RL",  "code": 5,  "label": "GUARDAFANGO POSTERIOR IZQUIERDO",  "position": "0.95 0.80 -1.35" },
+    { "id": "GUARDAFANGO_RR",  "code": 7,  "label": "GUARDAFANGO POSTERIOR DERECHO",    "position": "-0.95 0.80 -1.35" },
+
+    { "id": "PUERTA_FL",       "code": 8,  "label": "PUERTA DELANTERA IZQUIERDA",       "position": "0.90 0.75 0.30" },
+    { "id": "PUERTA_FR",       "code": 10, "label": "PUERTA DELANTERA DERECHA",        "position": "-0.90 0.75 0.30" },
+
+    { "id": "PUERTA_RL",       "code": 9,  "label": "PUERTA POSTERIOR IZQUIERDA",      "position": "0.90 0.75 -0.40" },
+    { "id": "PUERTA_RR",       "code": 11, "label": "PUERTA POSTERIOR DERECHA",       "position": "-0.90 0.75 -0.40" },
+
+    { "id": "LLANTA_FL",       "code": 58, "label": "LLANTA DELANTERA IZQUIERDA",      "position": "0.95 0.40 1.25" },
+    { "id": "LLANTA_FR",       "code": 61, "label": "LLANTA DELANTERA DERECHA",       "position": "-0.95 0.40 1.85" },
+
+    { "id": "LLANTA_RL",       "code": 59, "label": "LLANTA POSTERIOR IZQUIERDA",     "position": "0.95 0.40 -1.10" },
+    { "id": "LLANTA_RR",       "code": 60, "label": "LLANTA POSTERIOR DERECHA",      "position": "-0.95 0.40 -1.10" },
+   
+    { "id": "CAPO",            "code": 30, "label": "CAPÓ",                     "position": "0 0.88 1.55" },
+    { "id": "PARABRISAS_DEL",  "code": 38, "label": "PARABRISAS DELANTERO",     "position": "0 1.22 0.85" },
+    { "id": "TECHO",           "code": 46, "label": "TECHO",                    "position": "0 1.5 -0.05" },
+
+    { "id": "FAROS_DEL_DER",   "code": 40, "label": "FARO DELANTERO DERECHO", "position": "-0.70 0.58 2.18" },
+    { "id": "FAROS_DEL_IZQ",   "code": 42, "label": "FARO DELANTERO IZQUIERDO",   "position": "0.70 0.58 2.18" },
+    { "id": "LUCES_TRA_IZQ",   "code": 43, "label": "LUZ TRASERA IZQUIERDA",    "position": "-0.65 0.85 -2.25" },
+    { "id": "LUCES_TRA_DER",   "code": 41, "label": "LUZ TRASERA DERECHA",      "position": "0.65 0.85 -2.25" },
+
+    { "id": "MALETERA",        "code": 24, "label": "MALETERA",                 "position": "0 1.12 -2.20" },
+    { "id": "PARABRISAS_TRA",  "code": 39, "label": "PARABRISAS POSTERIOR",     "position": "0 1.20 -1.55" },
+    { "id": "PARACHOQUE_TRA",  "code": 3,  "label": "PARACHOQUE POSTERIOR",     "position": "0 0.45 -2.50" },
+  { "id": "LIMPIAPARABRISAS", "code": 34, "label": "LIMPIAPARABRISAS", "position": "0 0.95 1.25" },
+
+  { "id": "TABLERO", "code": 79, "label": "TABLERO / CONSOLA / INSTRUMENTOS", "position": "0 0.95 0.90" },
+
+  { "id": "ASIENTO_POST", "code": 73, "label": "ASIENTO POSTERIOR", "position": "0 0.9 -1" },
+  { "id": "ASIENTO_DEL_IZQ", "code": 71, "label": "ASIENTO DELANTERO IZQUIERDO", "position": "0.40 1 -0.10" },
+  { "id": "ASIENTO_DEL_DER", "code": 72, "label": "ASIENTO DELANTERO DERECHO", "position": "-0.40 1 -0.10" },
+
+  { "id": "VOLANTE", "code": 78, "label": "VOLANTE / TIMÓN / AIRBAG", "position": "0.42 0.95 0.55" },
+
+  { "id": "PILAR_DEL_IZQ", "code": 65, "label": "PILAR DELANTERO IZQUIERDO", "position": "0.70 1.15 0.75" },
+  { "id": "PILAR_POST_IZQ", "code": 66, "label": "PILAR POSTERIOR IZQUIERDO", "position": "0.65 1.25 -1.25" },
+  { "id": "PILAR_DEL_DER", "code": 67, "label": "PILAR DELANTERO DERECHO", "position": "-0.70 1.15 0.75" },
+  { "id": "PILAR_POST_DER", "code": 68, "label": "PILAR POSTERIOR DERECHO", "position": "-0.65 1.25 -1.25" },
+
+  {
+      "id": "area-12-estribo-int-izq",
+      "code": 12,
+      "label": "ESTRIBO INTERIOR IZQUIERDO / MOLDURA",
+      "position": "0.90 0.22 -0.1"
+    },
+    {
+      "id": "area-13-estribo-int-der",
+      "code": 13,
+      "label": "ESTRIBO INTERIOR DERECHO / MOLDURA",
+      "position": "-0.90 0.22 -0.1"
+    }
+
+
+  ]
+}

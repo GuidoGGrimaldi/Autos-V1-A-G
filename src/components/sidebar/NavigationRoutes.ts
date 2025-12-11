@@ -1,7 +1,10 @@
+// src/components/sidebar/navigationRoutes.ts
+
 export interface INavigationRoute {
   name: string
   displayName: string
   meta: { icon: string }
+  route?: string | { name: string }     // ✅ agregado
   children?: INavigationRoute[]
 }
 
@@ -11,97 +14,54 @@ export default {
     displayName: 'navigationRoutes.home',
   },
   routes: [
+    // Embarques (router name: 'embarques')
     {
-      name: 'dashboard',
-      displayName: 'menu.dashboard',
+      name: 'embarques',
+      displayName: 'Embarques',
       meta: {
-        icon: 'vuestic-iconset-dashboard',
+        icon: 'directions_boat',
       },
-    },
-    {
-      name: 'users',
-      displayName: 'menu.users',
-      meta: {
-        icon: 'group',
-      },
-    },
-    {
-      name: 'projects',
-      displayName: 'menu.projects',
-      meta: {
-        icon: 'folder_shared',
-      },
-    },
-    {
-      name: 'payments',
-      displayName: 'menu.payments',
-      meta: {
-        icon: 'credit_card',
-      },
-      children: [
-        {
-          name: 'payment-methods',
-          displayName: 'menu.payment-methods',
-        },
-        {
-          name: 'pricing-plans',
-          displayName: 'menu.pricing-plans',
-        },
-        {
-          name: 'billing',
-          displayName: 'menu.billing',
-        },
-      ],
-    },
-    {
-      name: 'auth',
-      displayName: 'menu.auth',
-      meta: {
-        icon: 'login',
-      },
-      children: [
-        {
-          name: 'login',
-          displayName: 'menu.login',
-        },
-        {
-          name: 'signup',
-          displayName: 'menu.signup',
-        },
-        {
-          name: 'recover-password',
-          displayName: 'menu.recover-password',
-        },
-      ],
+      route: { name: 'embarques' },      // ✅ navega por nombre de ruta
     },
 
+    // Autos (router name: 'autos')
     {
-      name: 'faq',
-      displayName: 'menu.faq',
+      name: 'autos',
+      displayName: 'Autos',
       meta: {
-        icon: 'quiz',
+        icon: 'directions_car',
       },
+      route: { name: 'autos' },          // ✅ nuevo apartado en el menú
     },
+
+    // Grupo "Opciones" (colapsable)
     {
-      name: '404',
-      displayName: 'menu.404',
-      meta: {
-        icon: 'vuestic-iconset-files',
-      },
-    },
-    {
-      name: 'preferences',
-      displayName: 'menu.preferences',
-      meta: {
-        icon: 'manage_accounts',
-      },
-    },
-    {
-      name: 'settings',
-      displayName: 'menu.settings',
+      name: 'opciones',
+      displayName: 'Opciones',
       meta: {
         icon: 'settings',
       },
+      // ⚠️ Nota: el padre no necesita route si sólo sirve para colapsar
+      children: [
+        {
+          name: 'cerrar-sesion-1',
+          displayName: 'Cerrar sesión',
+          meta: { icon: 'logout' },
+          route: '/',                    // usa una ruta existente o la que prefieras
+        },
+        {
+          name: 'cerrar-sesion-2',
+          displayName: 'Cerrar sesión',
+          meta: { icon: 'logout' },
+          route: '/',                    // placeholder; puedes cambiarlo
+        },
+        {
+          name: 'cerrar-sesion-3',
+          displayName: 'Cerrar sesión',
+          meta: { icon: 'logout' },
+          route: '/',                    // placeholder; puedes cambiarlo
+        },
+      ],
     },
   ] as INavigationRoute[],
 }

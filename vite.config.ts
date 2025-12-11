@@ -5,10 +5,14 @@ import { fileURLToPath } from 'url'
 import VueI18nPlugin from '@intlify/unplugin-vue-i18n/vite'
 import { vuestic } from '@vuestic/compiler/vite'
 
-// https://vitejs.dev/config/
 export default defineConfig({
   build: {
     sourcemap: true,
+  },
+  resolve: {
+    alias: {
+      '@': resolve(__dirname, 'src'),
+    },
   },
   plugins: [
     vuestic({
